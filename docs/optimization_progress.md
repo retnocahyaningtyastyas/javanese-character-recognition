@@ -1,0 +1,55 @@
+# Progres optimasi
+- Audit selesai. Split tetap, 26 kandidat ditinjau. Protokol dikunci. Cache fitur dimulai.
+- 2026-12-26 11:21 00_smoke/Adam/20261226_112125_d3c141 unit F1 validasi 0.0301, 1 epoch, 2.2 s
+- 2026-12-26 11:21 01_extended/Adam/20261226_112131_7d165f unit F1 validasi 0.5793, 30 epoch, 8.8 s
+- 2026-12-26 11:21 01_extended/RMSprop/20261226_112140_3ae049 unit F1 validasi 0.5554, 30 epoch, 8.6 s
+- 2026-12-26 11:21 01_extended/Nadam/20261226_112149_a9d451 unit F1 validasi 0.5793, 30 epoch, 9.2 s
+- 2026-12-26 11:22 02_preprocessing/Adam/20261226_112159_60ebb6 mobile F1 validasi 0.5853, 30 epoch, 8.8 s
+- 2026-12-26 11:22 02_preprocessing/RMSprop/20261226_112208_293b95 mobile F1 validasi 0.5544, 30 epoch, 8.3 s
+- 2026-12-26 11:22 02_preprocessing/Nadam/20261226_112217_4d4bb5 mobile F1 validasi 0.5853, 30 epoch, 9.4 s
+- 2026-12-26 11:22 02_preprocessing/Adam/20261226_112227_056c2c unit_pad F1 validasi 0.6163, 30 epoch, 8.4 s
+- 2026-12-26 11:22 02_preprocessing/RMSprop/20261226_112236_2ddcb1 unit_pad F1 validasi 0.5962, 30 epoch, 7.8 s
+- 2026-12-26 11:22 02_preprocessing/Nadam/20261226_112245_637dbb unit_pad F1 validasi 0.6176, 30 epoch, 10.2 s
+- 2026-12-26 11:23 02_preprocessing/Adam/20261226_112255_307263 mobile_pad F1 validasi 0.5850, 30 epoch, 8.9 s
+- 2026-12-26 11:23 02_preprocessing/RMSprop/20261226_112305_306c61 mobile_pad F1 validasi 0.5426, 30 epoch, 7.9 s
+- 2026-12-26 11:23 02_preprocessing/Nadam/20261226_112313_33fbff mobile_pad F1 validasi 0.5838, 30 epoch, 9.9 s
+- 2026-12-26 11:24 03_aug/Adam/20261226_112418_fcfe94 unit_pad F1 validasi 0.6223, 30 epoch, 9.4 s
+- 2026-12-26 11:24 05_tuning/Adam/20261226_112447_dd62d4 unit_pad F1 validasi 0.6569, 30 epoch, 9.2 s
+- 2026-12-26 11:25 05_tuning/Adam/20261226_112457_853dca unit_pad F1 validasi 0.4477, 30 epoch, 8.4 s
+- 2026-12-26 11:25 03_aug/RMSprop/20261226_112506_84b3bf unit_pad F1 validasi 0.5814, 30 epoch, 8.7 s
+- 2026-12-26 11:25 05_tuning/RMSprop/20261226_112515_c76417 unit_pad F1 validasi 0.6371, 30 epoch, 9.2 s
+- 2026-12-26 11:25 05_tuning/RMSprop/20261226_112525_3c6a4c unit_pad F1 validasi 0.3695, 30 epoch, 8.0 s
+- 2026-12-26 11:25 03_aug/Nadam/20261226_112534_82f41f unit_pad F1 validasi 0.6260, 30 epoch, 9.5 s
+- 2026-12-26 11:25 05_tuning/Nadam/20261226_112544_a8c653 unit_pad F1 validasi 0.6627, 30 epoch, 10.1 s
+- 2026-12-26 11:26 05_tuning/Nadam/20261226_112554_189f28 unit_pad F1 validasi 0.4241, 30 epoch, 10.2 s
+- 2026-12-26 11:26 04_fine/Adam/20261226_112605_015402 unit_pad F1 validasi 0.6554, 5 epoch, 5.8 s
+- 2026-12-26 11:26 04_fine/Adam/20261226_112613_976085 unit_pad F1 validasi 0.6554, 5 epoch, 6.0 s
+- 2026-12-26 11:26 04_fine/RMSprop/20261226_112622_00fe7f unit_pad F1 validasi 0.7244, 5 epoch, 5.6 s
+- 2026-12-26 11:26 04_fine/RMSprop/20261226_112630_61b4e2 unit_pad F1 validasi 0.6546, 5 epoch, 4.9 s
+- 2026-12-26 11:26 04_fine/Nadam/20261226_112638_cb0f27 unit_pad F1 validasi 0.6714, 5 epoch, 6.2 s
+- 2026-12-26 11:26 04_fine/Nadam/20261226_112647_700922 unit_pad F1 validasi 0.6554, 5 epoch, 6.8 s
+- 2026-12-26 11:26 Pilihan seed 42 dikunci berdasarkan validasi. Ulangan memakai konfigurasi tetap.
+- 2026-12-26 11:27 06_repeat/Adam/20261226_112656_6ea508 unit_pad F1 validasi 0.6604, 30 epoch, 9.0 s
+- 2026-12-26 11:27 06_repeat/Adam/20261226_112706_399ecf unit_pad F1 validasi 0.7274, 30 epoch, 9.5 s
+- 2026-12-26 11:27 06_repeat/RMSprop/20261226_112716_3f61f2 unit_pad F1 validasi 0.6714, 30 epoch, 8.1 s
+- 2026-12-26 11:27 06_repeat_ft/RMSprop/20261226_112725_c9d18a unit_pad F1 validasi 0.7374, 5 epoch, 5.5 s
+- 2026-12-26 11:27 06_repeat/RMSprop/20261226_112733_65a8ed unit_pad F1 validasi 0.7193, 30 epoch, 8.6 s
+- 2026-12-26 11:27 06_repeat_ft/RMSprop/20261226_112742_449a87 unit_pad F1 validasi 0.7252, 5 epoch, 5.3 s
+- 2026-12-26 11:28 06_repeat/Nadam/20261226_112750_fd4fac unit_pad F1 validasi 0.6710, 30 epoch, 10.0 s
+- 2026-12-26 11:28 06_repeat_ft/Nadam/20261226_112800_15e573 unit_pad F1 validasi 0.7034, 5 epoch, 5.9 s
+- 2026-12-26 11:28 06_repeat/Nadam/20261226_112809_219c2b unit_pad F1 validasi 0.7274, 30 epoch, 9.6 s
+- 2026-12-26 11:28 06_repeat_ft/Nadam/20261226_112819_4cce2d unit_pad F1 validasi 0.6894, 5 epoch, 6.3 s
+- 2026-12-26 11:28 Daftar evaluasi terkunci. Tidak ada pemilihan berdasarkan test.
+- 2026-12-26 11:29 Evaluasi 05_tuning/Adam/20261226_112447_dd62d4 akurasi 80.00%
+- 2026-12-26 11:29 Evaluasi 04_fine/RMSprop/20261226_112622_00fe7f akurasi 80.00%
+- 2026-12-26 11:29 Evaluasi 04_fine/Nadam/20261226_112638_cb0f27 akurasi 80.00%
+- 2026-12-26 11:29 Evaluasi 06_repeat/Adam/20261226_112656_6ea508 akurasi 78.00%
+- 2026-12-26 11:30 Evaluasi 06_repeat/Adam/20261226_112706_399ecf akurasi 82.00%
+- 2026-12-26 11:30 Evaluasi 06_repeat_ft/RMSprop/20261226_112725_c9d18a akurasi 80.00%
+- 2026-12-26 11:30 Evaluasi 06_repeat_ft/RMSprop/20261226_112742_449a87 akurasi 82.00%
+- 2026-12-26 11:30 Evaluasi 06_repeat_ft/Nadam/20261226_112800_15e573 akurasi 80.00%
+- 2026-12-26 11:30 Evaluasi 06_repeat_ft/Nadam/20261226_112819_4cce2d akurasi 82.00%
+- 2026-12-26 11:30 Model aktif terverifikasi dengan SHA-256. Backup baseline utuh.
+- Grafik, laporan numerik, notebook publik dan AppTest selesai. Tiga model cocok untuk 50 masukan uji masing-masing. Input rusak ditolak.
+- Environment .venv310 siap. pip check, tiga kernel notebook, audit ulang, resume, hasil evaluasi dan AppTest lulus.
+- Audit daftar publikasi lokal selesai. Perintah pemulihan ada di [panduan](reproduction.md). Hasil dan batasan tersedia di [laporan](optimization_report.md). Belum dipublikasikan.

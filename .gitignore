@@ -1,0 +1,37 @@
+# Local Python environment and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Keep unpublished data and model artifacts local until permissions are confirmed
+/data/aksaraJawa/dataset/
+/models/*.h5
+/samples/*
+!/samples/README.md
+
+# Retained legacy copy; inspect before deciding whether to archive or remove
+/TUBES_VISKOM/
+
+# Dataset files
+data/*.zip
+data/dataset/
+
+# Generated experiment artifacts
+results/experiments/
+
+.venv*/
+.vscode/
+*backup*.ipynb
+.env*
+.streamlit/
+*.keras
+*.h5
+*.zip
+/data/*
+!/data/README.md
+results/audit/
+results/optimization/
+.local/
+*.pem

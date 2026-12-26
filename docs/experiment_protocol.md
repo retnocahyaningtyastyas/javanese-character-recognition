@@ -1,0 +1,5 @@
+# Protokol sebelum eksperimen
+
+Gunakan split berstrata 42 yang tetap. Pilih checkpoint pada minimum loss validasi. Urutkan konfigurasi per optimizer menurut F1 tertimbang validasi, akurasi, F1 makro lalu loss terendah. Pertahankan baseline jika F1 tidak naik. Kunci pilihan sebelum evaluasi test. Seed demo selalu 42. Hasil test lama sudah diketahui sehingga evaluasi tidak sepenuhnya buta.
+
+Bandingkan 30 epoch dengan 10, lalu rentang piksel dan padding secara faktorial. Coba satu varian augmentasi tetap per gambar latih bergantian dengan asli. Bandingkan dropout lebih kecil dan lapisan lebih kecil secara terpisah. Buka hanya Conv_1 setelah memilih kepala terbaik, BN tetap beku. Dua laju belajar dimulai dari checkpoint yang sama. Batasi fine-tuning hingga 5 epoch. Jalankan berurutan. Jangan menafsirkan pilihan individual sebagai perbandingan terkontrol.

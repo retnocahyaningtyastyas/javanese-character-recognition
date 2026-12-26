@@ -1,0 +1,4 @@
+optimizer,total_images,train_images,val_images,test_images,epochs,learning_rate,test_accuracy,weighted_precision,weighted_recall,weighted_f1_score,test_loss,val_accuracy,val_loss
+Adam,1000,800,100,100,10,0.0001,0.6300,0.7664,0.6300,0.6254,1.6140,0.5700,1.6588
+RMSprop,500,400,50,50,20,0.0001,0.4800,0.4608,0.4800,0.4351,1.8966,0.6000,1.7103
+Nadam,500,400,50,50,20,0.0001,0.4600,0.6630,0.4600,0.4607,1.8627,0.5600,1.7383
